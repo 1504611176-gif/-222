@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "icon_ui_best_price.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

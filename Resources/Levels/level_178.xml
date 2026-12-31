@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2009 sp1 (http://www.altova.com) by EMBRACE (EMBRACE) -->
+<Level class="LevelData" namespace="com.inoco.baseDefender.gameData" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\Level.xsd">
+	<i_maxVisible>10</i_maxVisible>
+	<img_background>background1</img_background>
+	<reward class="LevelRewardData">
+		<i_silver>2000</i_silver>
+		<i_gold>1</i_gold>
+		<i_minBasePercent>90</i_minBasePercent>
+		<i_baseSilver>500</i_baseSilver>
+		<i_baseGold>1</i_baseGold>
+	</reward>
+	<waves class="[IWaveData]">
+		<Wave class="WaveData">
+			<f_time>1</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>25</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>5</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>arta_violet</s_name>
+				<s_name>mammoth_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>15</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>75</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>tetsubo_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>20</f_time>
+			<i_power>900</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>cerber_violet</s_name>
+				<s_name>smk_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>25</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>30</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>90</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>cerber_violet</s_name>
+				<s_name>smk_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>35</f_time>
+			<i_power>900</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>tetsubo_orange</s_name>
+				<s_name>hover_triple_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>40</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>arta_violet</s_name>
+				<s_name>mammoth_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>45</f_time>
+			<i_power>900</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>25</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>50</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>75</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>tetsubo_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>55</f_time>
+			<i_power>700</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>hover_triple_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>60</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>cerber_violet</s_name>
+				<s_name>smk_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>65</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Cone</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>tetsubo_orange</s_name>
+				<s_name>saigak_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>70</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_orange</s_name>
+				<s_name>tetsubo_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>75</f_time>
+			<i_power>500</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>arta_violet</s_name>
+				<s_name>mammoth_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>76</f_time>
+			<i_power>500</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>80</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>saigak_orange</s_name>
+				<s_name>hover_double_orange</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>80</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>cerber_violet</s_name>
+				<s_name>smk_violet</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>90</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Line</s_pattern>
+			<randomEnemies class="[string]">
+				<s_name>tetsubo_orange</s_name>
+				<s_name>hover_triple_orange</s_name>
+				<s_name>hound_orange</s_name>
+			</randomEnemies>
+		</Wave>
+	</waves>
+</Level>
+

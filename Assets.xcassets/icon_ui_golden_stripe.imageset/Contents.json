@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "icon_ui_golden_stripe.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

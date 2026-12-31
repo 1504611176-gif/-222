@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2005 sp1 U (http://www.xmlspy.com) by any (Ru-Board) -->
+<Level class="LevelData" namespace="com.inoco.baseDefender.gameData" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\xsd\Level.xsd">
+	<i_maxVisible>15</i_maxVisible>
+	<img_background>background1</img_background>
+	<reward class="LevelRewardData">
+		<i_silver>2000</i_silver>
+		<i_gold>1</i_gold>
+		<i_minBasePercent>90</i_minBasePercent>
+		<i_baseSilver>500</i_baseSilver>
+		<i_baseGold>1</i_baseGold>
+	</reward>
+	<waves class="[IWaveData]">
+		<Wave class="WaveData">
+			<f_time>1</f_time>
+			<i_power>500</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>2</f_time>
+			<i_power>500</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>80</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>3</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hound_white</s_name>
+				<s_name>saigak_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>10</f_time>
+			<i_power>700</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>30</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>11</f_time>
+			<i_power>700</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>70</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>12</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hound_white</s_name>
+				<s_name>saigak_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>21</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>22</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>80</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>23</f_time>
+			<i_power>1600</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>antigrav_white</s_name>
+				<s_name>tetsubo_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>31</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>30</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>32</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>70</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>33</f_time>
+			<i_power>1600</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>antigrav_white</s_name>
+				<s_name>tetsubo_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>41</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>42</f_time>
+			<i_power>800</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>80</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>45</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hound_white</s_name>
+				<s_name>saigak_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>50</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>30</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>51</f_time>
+			<i_power>1000</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>70</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>jeep_white</s_name>
+				<s_name>crow_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>55</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hound_white</s_name>
+				<s_name>saigak_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>61</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>62</f_time>
+			<i_power>1200</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>80</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>65</f_time>
+			<i_power>1600</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>antigrav_white</s_name>
+				<s_name>tetsubo_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>71</f_time>
+			<i_power>1600</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>30</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>72</f_time>
+			<i_power>1600</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>70</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_double_white</s_name>
+				<s_name>hover_triple_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>75</f_time>
+			<i_power>1600</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>50</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>antigrav_white</s_name>
+				<s_name>tetsubo_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>85</f_time>
+			<i_power>3200</i_power>
+			<s_pattern>Cone</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>hover_triple_white</s_name>
+				<s_name>tetsubo_white</s_name>
+			</randomEnemies>
+		</Wave>
+		<Wave class="WaveData">
+			<f_time>90</f_time>
+			<i_power>3200</i_power>
+			<s_pattern>Line</s_pattern>
+			<i_fixedPlace>20</i_fixedPlace>
+			<randomEnemies class="[string]">
+				<s_name>arta_white</s_name>
+			</randomEnemies>
+		</Wave>
+	</waves>
+</Level>
+

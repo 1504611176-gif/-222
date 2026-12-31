@@ -1,0 +1,1005 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2005 sp1 U (http://www.xmlspy.com) by any (Ru-Board) -->
+<LevelList class="[LevelDesc]" namespace="com.inoco.baseDefender.gameData">
+	<Level class="LevelDesc">
+		<s_name>level_001</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_002</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_003</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_004</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_005</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_006</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_007</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_008</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_009</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_010</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_011</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_012</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_013</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_014</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_015</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_016</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_017</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_018</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_019</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_020</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_021</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_022</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_023</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_024</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_025</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_026</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_027</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_028</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_029</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_030</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_031</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_032</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_033</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_034</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_035</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_036</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_037</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_038</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_039</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_040</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_041</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_042</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_043</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_044</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_045</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_046</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_047</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_048</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_049</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_050</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_051</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_052</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_053</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_054</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_055</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_056</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_057</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_058</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_059</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_060</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_061</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_062</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_063</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_064</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_065</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_066</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_067</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_068</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_069</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_070</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_071</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_072</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_073</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_074</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_075</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_076</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_077</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_078</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_079</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_080</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_081</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_082</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_083</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_084</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_085</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_086</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_087</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_088</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_089</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_090</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_091</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_092</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_093</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_094</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_095</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_096</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_097</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_098</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_099</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_100</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_101</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_102</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_103</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_104</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_105</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_106</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_107</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_108</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_109</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_110</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_111</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_112</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_113</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_114</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_115</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_116</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_117</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_118</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_119</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_120</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_121</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_122</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_123</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_124</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_125</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_126</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_127</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_128</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_129</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_130</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_131</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_132</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_133</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_134</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_135</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_136</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_137</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_138</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_139</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_140</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_141</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_142</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_143</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_144</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_145</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_146</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_147</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_148</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_149</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_150</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_151</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_152</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_153</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_154</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_155</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_156</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_157</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_158</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_159</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_160</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_161</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_162</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_163</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_164</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_165</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_166</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_167</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_168</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_169</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_170</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_171</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_172</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_173</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_174</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_175</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_176</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_177</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_178</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_179</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_180</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_181</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_182</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_183</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_184</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_185</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_186</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_187</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_188</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_189</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_190</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_191</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_192</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_193</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_194</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_195</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_196</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_197</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_198</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_199</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_200</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_201</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_202</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_203</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_204</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_205</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_206</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_207</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_208</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_209</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_210</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_211</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_212</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_213</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_214</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_215</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_216</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_217</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_218</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_219</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_220</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_221</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_222</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_223</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_224</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_225</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_226</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_227</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_228</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_229</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_230</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_231</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_232</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_233</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_234</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_235</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_236</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_237</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_238</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_239</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_240</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_241</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_242</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_243</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_244</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_245</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_246</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_247</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_248</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_249</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+	<Level class="LevelDesc">
+		<s_name>level_250</s_name>
+		<f_powerMult>1.0</f_powerMult>
+	</Level>
+</LevelList>
+
